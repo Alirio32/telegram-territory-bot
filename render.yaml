@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: telegram-territory-bot
+    env: python
+    buildCommand: ""
+    startCommand: "python telegram_bot.py"
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: TU_TOKEN_AQUI
